@@ -1,0 +1,81 @@
+pa_id,patient,payer,service,cpt,urgency,submitted,status,decision_date,auth_number,valid_from,valid_to,units_approved,units_used
+PA-26001,Jordan Ortiz,Cigna,Knee arthroplasty,27447,standard,2026-11-16,submitted,,,,,,
+PA-26002,Sam Reed,Cigna,Echocardiogram,93306,expedited,2026-11-25,submitted,,,,,,
+PA-26003,Taylor Reed,UnitedHealthcare,Infusion therapy,96413,standard,2026-11-24,pending_info,,,,,,
+PA-26004,Drew Reed,UnitedHealthcare,MRI lumbar spine,72148,standard,2026-09-18,approved,2026-09-23,AUTH888864,2026-09-23,2026-11-22,1,0
+PA-26005,Taylor Singh,Humana,Physical therapy,97110,standard,2026-08-20,approved,2026-08-30,AUTH447197,2026-08-30,2027-02-26,24,24
+PA-26006,Casey Reed,Medicare Advantage,Echocardiogram,93306,standard,2026-11-04,appealed,2026-11-15,,,,,
+PA-26007,Riley Ortiz,Blue Cross,Infusion therapy,96413,expedited,2026-10-03,approved,2026-10-07,AUTH143944,2026-10-07,2027-02-04,12,12
+PA-26008,Drew Brooks,Aetna,Chiropractic,98941,standard,2026-08-09,approved,2026-08-15,AUTH501429,2026-08-15,2026-11-13,18,1
+PA-26009,Taylor Khan,Humana,Echocardiogram,93306,expedited,2026-09-22,appealed,2026-09-23,,,,,
+PA-26010,Jamie Ortiz,Humana,Echocardiogram,93306,standard,2026-08-23,appealed,2026-08-31,,,,,
+PA-26011,Jordan Rivera,Aetna,MRI lumbar spine,72148,standard,2026-09-08,approved,2026-09-16,AUTH631355,2026-09-16,2026-12-15,1,0
+PA-26012,Drew Patel,UnitedHealthcare,Chiropractic,98941,standard,2026-10-21,appealed,2026-10-28,,,,,
+PA-26013,Sam Nguyen,UnitedHealthcare,Sleep study,95810,standard,2026-10-23,approved,2026-10-28,AUTH552234,2026-10-28,2027-04-26,1,1
+PA-26014,Riley Chen,Medicare Advantage,Physical therapy,97110,standard,2026-10-29,approved,2026-11-05,AUTH121118,2026-11-05,2027-01-04,24,7
+PA-26015,Taylor Khan,Humana,Knee arthroplasty,27447,standard,2026-09-02,approved,2026-09-12,AUTH657663,2026-09-12,2027-03-11,1,1
+PA-26016,Taylor Khan,Aetna,CT abdomen/pelvis,74177,standard,2026-10-27,denied,2026-11-05,,,,,
+PA-26017,Taylor Patel,Cigna,MRI brain,70551,standard,2026-09-10,approved,2026-09-17,AUTH408162,2026-09-17,2026-12-16,1,1
+PA-26018,Alex Singh,Medicare Advantage,Sleep study,95810,standard,2026-08-22,appealed,2026-09-03,,,,,
+PA-26019,Jordan Nguyen,Aetna,Physical therapy,97110,standard,2026-11-26,submitted,,,,,,
+PA-26020,Casey Chen,Aetna,MRI lumbar spine,72148,standard,2026-11-21,submitted,,,,,,
+PA-26021,Drew Singh,Cigna,Echocardiogram,93306,expedited,2026-10-10,denied,2026-10-11,,,,,
+PA-26022,Taylor Khan,Medicare Advantage,Sleep study,95810,standard,2026-08-04,approved,2026-08-13,AUTH376322,2026-08-13,2026-11-11,1,1
+PA-26023,Jamie Singh,Aetna,Sleep study,95810,standard,2026-08-28,approved,2026-09-05,AUTH637452,2026-09-05,2026-12-04,1,1
+PA-26024,Morgan Reed,UnitedHealthcare,Echocardiogram,93306,standard,2026-08-28,approved,2026-09-06,AUTH423856,2026-09-06,2026-12-05,1,1
+PA-26025,Morgan Reed,Cigna,Home health visits,G0299,standard,2026-09-08,approved,2026-09-12,AUTH486793,2026-09-12,2027-03-11,30,20
+PA-26026,Casey Nguyen,Blue Cross,CT abdomen/pelvis,74177,expedited,2026-09-14,approved,2026-09-15,AUTH128689,2026-09-15,2026-11-14,1,1
+PA-26027,Riley Reed,Humana,Sleep study,95810,expedited,2026-10-18,denied,2026-10-23,,,,,
+PA-26028,Sam Nguyen,Blue Cross,MRI brain,70551,standard,2026-10-21,approved,2026-11-02,AUTH405865,2026-11-02,2027-03-02,1,1
+PA-26029,Alex Ortiz,Aetna,Physical therapy,97110,standard,2026-08-25,approved,2026-08-31,AUTH789311,2026-08-31,2026-11-29,24,7
+PA-26030,Morgan Khan,Cigna,Echocardiogram,93306,standard,2026-08-12,approved,2026-08-16,AUTH870917,2026-08-16,2026-11-14,1,0
+PA-26031,Alex Rivera,Humana,Knee arthroplasty,27447,standard,2026-08-20,approved,2026-08-22,AUTH438251,2026-08-22,2026-12-20,1,1
+PA-26032,Jamie Patel,Cigna,Sleep study,95810,standard,2026-09-25,denied,2026-09-26,,,,,
+PA-26033,Avery Chen,Aetna,MRI brain,70551,standard,2026-11-24,submitted,,,,,,
+PA-26034,Taylor Chen,Medicare Advantage,Home health visits,G0299,expedited,2026-08-22,approved,2026-08-24,AUTH978226,2026-08-24,2026-10-23,30,0
+PA-26035,Taylor Nguyen,Blue Cross,Home health visits,G0299,standard,2026-11-22,pending_info,,,,,,
+PA-26036,Jordan Ortiz,Cigna,Sleep study,95810,standard,2026-11-21,pending_info,,,,,,
+PA-26037,Jordan Chen,Cigna,MRI lumbar spine,72148,standard,2026-08-12,appealed,2026-08-21,,,,,
+PA-26038,Riley Hayes,Medicare Advantage,Home health visits,G0299,standard,2026-08-17,appealed,2026-08-23,,,,,
+PA-26039,Riley Singh,UnitedHealthcare,Knee arthroplasty,27447,standard,2026-09-05,approved,2026-09-11,AUTH244824,2026-09-11,2026-11-10,1,0
+PA-26040,Avery Brooks,Blue Cross,MRI brain,70551,standard,2026-08-06,approved,2026-08-12,AUTH996364,2026-08-12,2027-02-08,1,0
+PA-26041,Riley Patel,Cigna,MRI lumbar spine,72148,expedited,2026-11-23,submitted,,,,,,
+PA-26042,Sam Chen,Blue Cross,CT abdomen/pelvis,74177,standard,2026-08-28,approved,2026-09-01,AUTH725080,2026-09-01,2026-10-31,1,0
+PA-26043,Sam Ortiz,UnitedHealthcare,MRI brain,70551,standard,2026-09-14,approved,2026-09-19,AUTH135559,2026-09-19,2026-11-18,1,1
+PA-26044,Avery Rivera,Cigna,MRI brain,70551,standard,2026-10-03,denied,2026-10-12,,,,,
+PA-26045,Drew Reed,Blue Cross,Sleep study,95810,standard,2026-09-27,approved,2026-10-09,AUTH574250,2026-10-09,2027-01-07,1,0
+PA-26046,Casey Rivera,UnitedHealthcare,Home health visits,G0299,standard,2026-11-05,approved,2026-11-13,AUTH564244,2026-11-13,2027-01-12,30,6
+PA-26047,Drew Hayes,Medicare Advantage,Sleep study,95810,standard,2026-09-01,approved,2026-09-09,AUTH994956,2026-09-09,2026-11-08,1,1
+PA-26048,Jamie Brooks,Cigna,Infusion therapy,96413,standard,2026-08-12,approved,2026-08-18,AUTH437968,2026-08-18,2027-02-14,12,3
+PA-26049,Casey Reed,Humana,CT abdomen/pelvis,74177,standard,2026-10-25,appealed,2026-11-02,,,,,
+PA-26050,Drew Nguyen,UnitedHealthcare,Home health visits,G0299,expedited,2026-10-13,approved,2026-10-20,AUTH229886,2026-10-20,2026-12-19,30,8
+PA-26051,Jordan Brooks,Humana,CT abdomen/pelvis,74177,standard,2026-10-03,approved,2026-10-14,AUTH343264,2026-10-14,2026-12-13,1,1
+PA-26052,Morgan Hayes,Blue Cross,MRI lumbar spine,72148,standard,2026-08-16,approved,2026-08-29,AUTH541814,2026-08-29,2026-12-27,1,0
+PA-26053,Drew Nguyen,Medicare Advantage,Sleep study,95810,standard,2026-11-23,submitted,,,,,,
+PA-26054,Casey Patel,Cigna,Knee arthroplasty,27447,standard,2026-09-21,approved,2026-10-01,AUTH654621,2026-10-01,2026-11-30,1,0
+PA-26055,Jordan Reed,Aetna,MRI brain,70551,standard,2026-08-17,denied,2026-08-25,,,,,
+PA-26056,Sam Khan,Humana,MRI lumbar spine,72148,standard,2026-09-17,appealed,2026-09-25,,,,,
+PA-26057,Sam Chen,Cigna,Sleep study,95810,standard,2026-11-04,approved,2026-11-10,AUTH552038,2026-11-10,2027-03-10,1,1
+PA-26058,Casey Nguyen,Humana,Chiropractic,98941,expedited,2026-08-19,approved,2026-08-24,AUTH581096,2026-08-24,2026-11-22,18,13
+PA-26059,Casey Nguyen,UnitedHealthcare,MRI brain,70551,standard,2026-08-05,approved,2026-08-14,AUTH365616,2026-08-14,2026-12-12,1,1
+PA-26060,Jamie Ortiz,Humana,MRI brain,70551,standard,2026-11-04,appealed,2026-11-08,,,,,
+PA-26061,Taylor Singh,Blue Cross,MRI brain,70551,standard,2026-08-16,appealed,2026-08-22,,,,,
+PA-26062,Taylor Chen,Humana,Home health visits,G0299,expedited,2026-08-31,approved,2026-09-08,AUTH322220,2026-09-08,2026-11-07,30,27
+PA-26063,Sam Reed,Medicare Advantage,Physical therapy,97110,standard,2026-11-01,approved,2026-11-09,AUTH757597,2026-11-09,2027-05-08,24,15
+PA-26064,Casey Reed,Humana,MRI brain,70551,standard,2026-09-13,approved,2026-09-20,AUTH423083,2026-09-20,2027-03-19,1,0
+PA-26065,Taylor Singh,Aetna,Chiropractic,98941,standard,2026-09-21,approved,2026-09-29,AUTH182216,2026-09-29,2026-12-28,18,1
+PA-26066,Casey Chen,Aetna,Home health visits,G0299,expedited,2026-11-19,pending_info,,,,,,
+PA-26067,Drew Brooks,Humana,Chiropractic,98941,standard,2026-08-08,approved,2026-08-11,AUTH640946,2026-08-11,2026-12-09,18,15
+PA-26068,Taylor Khan,Blue Cross,Physical therapy,97110,standard,2026-08-11,approved,2026-08-15,AUTH950615,2026-08-15,2026-12-13,24,16
+PA-26069,Casey Singh,Blue Cross,Echocardiogram,93306,standard,2026-08-24,denied,2026-09-01,,,,,
+PA-26070,Jordan Reed,UnitedHealthcare,MRI lumbar spine,72148,standard,2026-08-10,approved,2026-08-14,AUTH984388,2026-08-14,2026-12-12,1,0
+PA-26071,Casey Khan,Aetna,Infusion therapy,96413,standard,2026-09-08,appealed,2026-09-18,,,,,
+PA-26072,Sam Patel,Cigna,Sleep study,95810,standard,2026-08-14,approved,2026-08-21,AUTH756059,2026-08-21,2026-11-19,1,0
+PA-26073,Avery Rivera,Cigna,Infusion therapy,96413,expedited,2026-09-20,appealed,2026-09-21,,,,,
+PA-26074,Morgan Brooks,Medicare Advantage,Sleep study,95810,standard,2026-08-03,denied,2026-08-10,,,,,
+PA-26075,Sam Brooks,Blue Cross,MRI lumbar spine,72148,standard,2026-08-15,approved,2026-08-20,AUTH325359,2026-08-20,2026-10-19,1,0
+PA-26076,Taylor Ortiz,UnitedHealthcare,CT abdomen/pelvis,74177,standard,2026-11-18,denied,2026-11-25,,,,,
+PA-26077,Drew Reed,Cigna,Home health visits,G0299,standard,2026-11-22,submitted,,,,,,
+PA-26078,Casey Rivera,Humana,Home health visits,G0299,standard,2026-11-21,submitted,,,,,,
+PA-26079,Drew Singh,Humana,CT abdomen/pelvis,74177,standard,2026-10-24,approved,2026-11-07,AUTH827543,2026-11-07,2027-05-06,1,1
+PA-26080,Jordan Patel,Cigna,Chiropractic,98941,expedited,2026-11-01,approved,2026-11-03,AUTH247140,2026-11-03,2027-01-02,18,8
