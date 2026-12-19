@@ -220,6 +220,15 @@ main{align-items:start;}
 @media (max-width:640px){ main{grid-template-columns:1fr;} }
 .col{gap:24px;}
 .col i{border-radius:8px 8px 0 0;}
+
+/* grid items shrink so wide tables scroll inside their card instead of widening the page */
+main>*{min-width:0;}
+section{min-width:0;}
+.scroll{max-width:100%;}
+@media (max-width:640px){
+  th,td{white-space:normal; padding:10px 12px;}
+  .card,.panel,section{border-radius:18px;}
+}
 </style></head><body>
 <header><div class="brand"><div class="logo">C</div><div><div class="brand-name">Codifyre AI</div><div class="brand-sub">Prior Auth Tracker</div></div></div><div class="spacer"></div><button class="toggle" id="theme-toggle" type="button">Dark mode</button></header>
 <main><div class="pagehead"><h1>Prior auth worklist</h1><p class="sub">as of 2026-11-27</p></div><section class="kpis"><div class='card kpi'><span class='muted'>Total requests</span><b>80</b></div><div class='card kpi'><span class='muted'>Open</span><b>13</b></div><div class='card kpi'><span class='muted'>SLA breached</span><b>3</b></div><div class='card kpi'><span class='muted'>Due soon</span><b>6</b></div><div class='card kpi'><span class='muted'>Expiring / expired</span><b>18</b></div><div class='card kpi'><span class='muted'>Approval rate</span><b>83.3%</b></div><div class='card kpi'><span class='muted'>Avg decision days</span><b>6.7</b></div></section>
